@@ -1,0 +1,132 @@
+{
+  "books": [
+    {
+      "title": "Harry Potter",
+      "author": "J.K. Rowling",
+      "genre": "Fantasy",
+      "year": "1998",
+      "status": "Available",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "title": "The Hobbit",
+      "author": "J.R.R. Tolkien",
+      "genre": "Fantasy",
+      "year": "1930",
+      "status": "Issued"
+    },
+    {
+      "id": "d68a",
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "genre": "Horror",
+      "year": "1997",
+      "status": "Available"
+    },
+    {
+      "id": "1e28",
+      "title": "Anna Karenina",
+      "author": "Leo Tolstoy",
+      "genre": "Romantic",
+      "year": "2025",
+      "status": "Issued"
+    },
+    {
+      "id": "8e6b",
+      "title": "The Lord of the Rings",
+      "author": "J.R.R. Tolkien",
+      "genre": "Thriller",
+      "year": "1900",
+      "status": "Available"
+    },
+    {
+      "id": "28ee",
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "genre": "Romantic",
+      "year": "2011",
+      "status": "Issued"
+    },
+    {
+      "id": "a5a9",
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "genre": "Thriller",
+      "year": "1997",
+      "status": "Available"
+    },
+    {
+      "id": "803c",
+      "title": "A Suitable Boy",
+      "author": "Vikram Seth",
+      "genre": "Fantasy",
+      "year": "2025",
+      "status": "Issued"
+    },
+    {
+      "id": "b9b6",
+      "title": "Gitanjali",
+      "author": "Rabindranath Tagore",
+      "genre": "Fantasy",
+      "year": "1997",
+      "status": "Issued"
+    },
+    {
+      "id": "8c7b",
+      "title": "The Hunger Games",
+      "author": "Suzanne Collins",
+      "genre": "Fantasy",
+      "year": "2025",
+      "status": "Available"
+    },
+    {
+      "id": "eb54",
+      "title": "haiqa",
+      "author": "J.K. Rowling",
+      "genre": "Fantasy",
+      "year": "2025",
+      "status": "Available"
+    },
+    {
+      "id": "6013",
+      "title": "haiqa",
+      "author": "hojjlk",
+      "genre": "Fantasy",
+      "year": "2025",
+      "status": "Available"
+    },
+    {
+      "id": "bc5d",
+      "title": "hi",
+      "author": "bye",
+      "genre": "Fantasy",
+      "year": "2025",
+      "status": "Available"
+    },
+    {
+      "id": "6f98",
+      "title": "haiq",
+      "author": "adf",
+      "genre": "adf",
+      "year": "2025",
+      "status": "Available"
+    },
+    {
+      "id": "b7fb",
+      "title": "kjkj",
+      "author": "sd",
+      "genre": "sd",
+      "year": "2025",
+      "status": "Available"
+    },
+    {
+      "id": "2d22",
+      "title": "ki",
+      "author": "sda",
+      "genre": "dassa",
+      "year": "1997",
+      "status": "Issued"
+    }
+  ]
+}
